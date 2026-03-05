@@ -1,0 +1,9 @@
+{
+  "synonym_strength": 0.2,
+  "max_replacements_per_sentence": 2,
+  "min_word_len": 3,
+//   "pos_allowed": ["NOUN", "ADJF", "VERB"],
+  "blacklist_path": "augmentation/synonyms/blacklist.txt",
+  "synonym_source": "word2vec",  
+  "log_path": "augmentation/synonyms/logs/"
+}
